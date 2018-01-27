@@ -41,7 +41,9 @@ quandl.get("WIKI/AAPL", start_date="2016-12-31", end_date="20017-12-31", collaps
 ### Datasets
 * library `quantmod`: 
     - FRED = Federal Reserve Economic Data
-
+```
+getSymbols(tsy.2y, src = "FRED")
+```
 # Benchmark
 
 We will use a 60/40 stock/bond portfolio as a benchmark. E.g. investing 60% into Vanguard FTSE Canada All Cap (VCN.TO), 40% into the BMO Aggregate Bond ETF (ZAG):
