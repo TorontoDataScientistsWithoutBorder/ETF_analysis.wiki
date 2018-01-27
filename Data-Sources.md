@@ -5,6 +5,8 @@ One data source for ETF information is the [AlphaVantage](https://www.alphavanta
 ## Python
 Dow Jones time series data from AlphaVantage:
 ```
+import pandas as pd
+
 dow_jones = pd.read_json('https://www.alphavantage.co/query?function=TIME_SERIES_DAILY&symbol=DJI&interval=1min&apikey=ZCAUR16ZHUV4JQLL')
 dow_jones.head(10)
 ```
