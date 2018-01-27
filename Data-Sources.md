@@ -18,17 +18,24 @@ start_date, end_date = "2016-12-31", "2017-12-31"
 data = pdr.DataReader(tickers, data_source, start_date, end_date)
 
 #Get closing prices
-closing_price = data.ix['Close']
+closing_price = data.loc['Close']
 closing_price.head(10)
 ```
 ## R
 
 # Benchmark
 
-We will use a 60/40 stock/bond portfolio as a benchmark. 
+We will use a 60/40 stock/bond portfolio as a benchmark. E.g. investing 60% into Vanguard FTSE Canada All Cap (VCN.TO), 40% into the BMO Aggregate Bond ETF (ZAG):
 
 ## Python
-
+```
+ETF = pdr.DataReader('VCN.TO','yahoo','2016-12-31','2017-12-31')
+Bond = pdr.DataReader('ZAG','yahoo','2016-12-31','2017-12-31')
+portfolio = pd.concat([ETF['Close'] * 0.6, Bond.loc['Close'] * 0.4], axis=1)
+portfolio.columns = ['VCN.TO','ZAG']
+portfolio
+```
+Note that free finance data sources (even Yahoo and Google) are not always reliable, do have missing data, and are subject to random changes. 
 
 ## R
 
