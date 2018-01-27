@@ -54,7 +54,6 @@ portfolio = pd.concat([ETF['Close'] * 0.6, Bond.loc['Close'] * 0.4], axis=1)
 portfolio.columns = ['VCN.TO','ZAG']
 portfolio
 ```
-Note that free finance data sources (even Yahoo and Google) are not always reliable, do have missing data, and are subject to random changes. 
 
 ## R
 
