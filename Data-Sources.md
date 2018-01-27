@@ -23,6 +23,14 @@ data = pdr.DataReader(tickers, data_source, start_date, end_date)
 closing_price = data.loc['Close']
 closing_price.head(10)
 ```
+
+[Quandle](https://www.quandl.com/) is also an option. Simply sign up to get an API key, then pip install it. 
+```
+import quandl
+quandl.ApiConfig.api_key = $YOUR_API_KEY
+quandl.get("WIKI/AAPL", start_date="2016-12-31", end_date="20017-12-31", collapse="daily").head(10)
+
+```
 ## R
 
 # Benchmark
@@ -40,7 +48,5 @@ portfolio
 Note that free finance data sources (even Yahoo and Google) are not always reliable, do have missing data, and are subject to random changes. 
 
 ## R
-
-
 
 ## 
