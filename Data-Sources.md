@@ -35,12 +35,12 @@ quandl.get("WIKI/AAPL", start_date="2016-12-31", end_date="20017-12-31", collaps
 
 ### libraries:
 
-* quantmod
-* PerformanceAnalytics
+* install.packages("quantmod")
+* install.packages("PerformanceAnalytics")
 
-Datasets
----
-* 
+### Datasets
+* library `quantmod`: 
+    - FRED = Federal Reserve Economic Data
 
 # Benchmark
 
