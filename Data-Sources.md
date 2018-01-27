@@ -1,9 +1,9 @@
 # ETF information
 
-One data source for ETF information is the [AlphaVantage](https://www.alphavantage.co/) API, although it has some missing data (e.g. no datapoints on weekends)
+A few sources for stock/ETF information are the [AlphaVantage](https://www.alphavantage.co/) API and [Quandle](https://www.quandl.com/). Note that free sources of financial data tend to rely on services such as Yahoo and Google finance, which are not 100% reliable, are subject to random changes/downtime, and do have missing data.
 
 ## Python
-Dow Jones time series data from AlphaVantage:
+Dow Jones time series data from [AlphaVantage](https://www.alphavantage.co/):
 ```
 import pandas as pd
 
