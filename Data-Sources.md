@@ -33,8 +33,8 @@ quandl.get("WIKI/AAPL", start_date="2016-12-31", end_date="20017-12-31", collaps
 ```
 ## R
 
-libraries:
----
+### libraries:
+
 * quantmod
 * PerformanceAnalytics
 
