@@ -1,0 +1,3 @@
+Relevant readings/resources with a sentence or two of summary should go here.
+
+[Markovitz Portfolio Theory](https://www.investopedia.com/walkthrough/fund-guide/introduction/1/modern-portfolio-theory-mpt.aspx) - Given a limited amount of funds to allocate to a portfolio, and therefore a finite set of viable portfolios to choose from, the goal of the portfolio choice problem is to seek minimum risk for a given level of return and to seek maximum return for a given level of risk. 
