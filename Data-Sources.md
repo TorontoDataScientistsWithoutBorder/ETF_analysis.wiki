@@ -44,6 +44,11 @@ quandl.get("WIKI/AAPL", start_date="2016-12-31", end_date="20017-12-31", collaps
 ```
 getSymbols(tsy.2y, src = "FRED")
 ```
+    - Yahoo
+```
+getSymbols(tickers.top3.can.real.est.etf, src = "yahoo")
+```
+
 # Benchmark
 
 We will use a 60/40 stock/bond portfolio as a benchmark. E.g. investing 60% into Vanguard FTSE Canada All Cap (VCN.TO), 40% into the BMO Aggregate Bond ETF (ZAG):
