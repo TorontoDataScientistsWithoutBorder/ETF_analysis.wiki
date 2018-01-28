@@ -2,6 +2,6 @@
 
 2. In each ETF industry category, what are the top 3 individual ETF we should pick to construct our portfolio 
 
-The criteria to decide our top individual ETF
+The criteria we use to decide our top individual ETF in each industry
 ---
 
