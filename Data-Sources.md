@@ -40,14 +40,10 @@ quandl.get("WIKI/AAPL", start_date="2016-12-31", end_date="20017-12-31", collaps
 
 ### Datasets
 * library `quantmod`: 
-    - FRED = Federal Reserve Economic Data
+    - 1. FRED = Federal Reserve Economic Data
+    - 2. Yahoo
 ```
 getSymbols(tsy.2y, src = "FRED")
-```
-    
-    - Yahoo
-
-```
 getSymbols(tickers.top3.can.real.est.etf, src = "yahoo")
 ```
 
