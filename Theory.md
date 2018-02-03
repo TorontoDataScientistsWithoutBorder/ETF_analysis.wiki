@@ -4,13 +4,13 @@ Relevant background readings/resources should go here, with a short summary.
 
 ### Portfolio/asset evaluation
 
+[Sharpe Ratio](https://www.investopedia.com/terms/s/sharperatio.asp) - A very common metric for measuring the performance of a portfolio (basically expected return relative to a benchmark, adjusted for volatility).
+
 [Beta](https://en.wikipedia.org/wiki/Beta_(finance)) - The volatility of an asset relative to the market. I didn't find reading lots and lots of words on the internet very helpful/easy to understand so 
 
 <img src="http://mathurl.com/ycuqgsv8.png" />
 
 Where r<sub>b</sub> is the expected benchmark return and r<sub>a</sub> is the asset return predicted by linear regression <img src="http://mathurl.com/ydbm5afb.png" />.
-
-[Sharpe Ratio](https://www.investopedia.com/terms/s/sharperatio.asp) - A very common metric for measuring the performance of a portfolio (basically expected return relative to a benchmark, adjusted for volatility).
 
 [Markovitz Portfolio Theory](https://www.investopedia.com/walkthrough/fund-guide/introduction/1/modern-portfolio-theory-mpt.aspx) - Given a limited amount of funds to allocate to a portfolio, and therefore a finite set of viable portfolios to choose from, the goal of the portfolio choice problem is to minimize risk for a given level of return, and to maximize return for a given level of risk. The subset of [optimal portfolios](https://www.investopedia.com/terms/m/markowitzefficientset.asp) will form an ["Efficient Frontier"](https://www.investopedia.com/terms/e/efficientfrontier.asp) on a reward vs risk plot, and tend to be more diversified than suboptimal portfolios.
 
