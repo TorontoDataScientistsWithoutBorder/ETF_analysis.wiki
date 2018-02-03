@@ -12,7 +12,7 @@ Relevant background readings/resources should go here, with a short summary.
 
 Where r<sub>b</sub> is the expected benchmark return and r<sub>a</sub> is the asset return predicted by linear regression <img src="http://mathurl.com/ydbm5afb.png" />.
 
-[Markovitz Portfolio Theory](https://www.investopedia.com/walkthrough/fund-guide/introduction/1/modern-portfolio-theory-mpt.aspx) - Given a limited amount of funds to allocate to a portfolio, and therefore a finite set of viable portfolios to choose from, the goal of the portfolio choice problem is to minimize risk for a given level of return, and to maximize return for a given level of risk. The subset of [optimal portfolios](https://www.investopedia.com/terms/m/markowitzefficientset.asp) will form an ["Efficient Frontier"](https://www.investopedia.com/terms/e/efficientfrontier.asp) on a reward vs risk plot, and tend to be more diversified than suboptimal portfolios.
+[Markovitz Portfolio Theory](https://www.investopedia.com/walkthrough/fund-guide/introduction/1/modern-portfolio-theory-mpt.aspx) - Given a limited amount of funds to allocate to a portfolio, and therefore a finite set of viable portfolios to choose from, the goal of the portfolio choice problem is to minimize risk for a given level of return, and to maximize return for a given level of risk. The subset of [optimal portfolios](https://www.investopedia.com/terms/m/markowitzefficientset.asp) will form an [efficient frontier](https://www.investopedia.com/terms/e/efficientfrontier.asp) on a reward vs risk plot. Optimal portfolios tend to be more diversified than suboptimal portfolios. 
 
 [Capital Asset Pricing Model](https://www.investopedia.com/terms/c/capm.asp) - How to calculate expected return of a risky asset, given its risk. 
 
