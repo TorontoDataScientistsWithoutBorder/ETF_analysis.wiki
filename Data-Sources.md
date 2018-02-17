@@ -63,3 +63,7 @@ portfolio
 ## R
 
 ## 
+
+## References
+
+[Stock Price Prediction in LSTM](https://github.com/NourozR/Stock-Price-Prediction-LSTM)
